@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Karatone";
+  src: url("/fonts/Karatone.ttf") format("truetype");
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Karatone", Georgia, serif;
+  background: #ffffff;
+  color: #0f2a43;
+}
+
+button,
+input,
+select {
+  font-family: "Karatone", Georgia, serif;
+}
